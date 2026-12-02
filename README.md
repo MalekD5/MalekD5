@@ -36,7 +36,9 @@ My portfolio, as a game. Walk around my pixel-art room to find my projects, expe
 
 ### ✍️ Latest articles
 
-<!-- BLOG-POST-LIST:START -->- [Post-Mortem: Losing Access to My GitHub Account &lpar;And Why It Was Inevitable&rpar;](https://malekd5.com/articles/post-mortem-losing-access-to-my-github-account)
+<!-- BLOG-POST-LIST:START -->
+
+- [Post-Mortem: Losing Access to My GitHub Account &lpar;And Why It Was Inevitable&rpar;](https://malekd5.com/articles/post-mortem-losing-access-to-my-github-account)
 - [Minimal Changes, Maximum Understanding: Navigating Unfamiliar Code](https://malekd5.com/articles/minimal-change-principle)
 - [How I Built a Fully-Custom Blog with MDX and Next.js](https://malekd5.com/articles/mdx-nextjs-blog-setup)
 <!-- BLOG-POST-LIST:END -->
