@@ -1,0 +1,21 @@
+name: Latest articles
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # once a day, at 06:00 UTC
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write # lets it commit the updated README
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://malekd5.com/articles/rss.xml"
+          max_post_count: 3
+          template: "- [$title]($url) · $date$newline"
+          commit_message: "docs: update latest articles"
