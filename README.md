@@ -45,8 +45,6 @@ My portfolio, as a game. Walk around my pixel-art room to find my projects, expe
 
 [More articles →](https://malekd5.com/articles) · [RSS](https://malekd5.com/articles/rss.xml)
 
-[More articles →](https://malekd5.com/articles) · [RSS](https://malekd5.com/articles/rss.xml)
-
 ---
 
 <div align="center">
